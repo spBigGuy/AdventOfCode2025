@@ -1,4 +1,5 @@
 /bin/
+/res/
 .project
 .classpath
 .settings
