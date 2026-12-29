@@ -5,7 +5,7 @@ import dev.days.*;
 public class Main {
 	public static void main(String[] args) {
 		//int day = Integer.parseInt(args[0]);
-		int day = 4;
+		int day = 5;
 		Day d = null;		
 		switch(day) {
 		case 1:
@@ -21,6 +21,7 @@ public class Main {
 			d = new Day04();
 			break;
 		case 5:
+			d = new Day05();
 			break;
 		case 6:
 			break;
