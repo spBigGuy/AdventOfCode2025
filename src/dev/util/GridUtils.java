@@ -24,6 +24,15 @@ public class GridUtils {
 		return newGrid;
 	}
 	
+	public static boolean checkOutOfBounds(char[][] grid, int x, int y ){
+		if(0>x ||0> y|| x >= grid[0].length || y >= grid.length)
+            return true;
+        else
+            return false;
+	}
+	
+	
+	
 	public static void printGrid(char[][] grid){
         System.out.println();
         for(char[] row: grid){
